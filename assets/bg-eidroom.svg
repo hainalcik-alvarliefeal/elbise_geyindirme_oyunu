@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="700" viewBox="0 0 500 700">
+
+  <rect width="500" height="700" fill="#FFF4F8"/>
+  <rect x="330" y="125" width="115" height="155" rx="16" fill="#DDF4FF" stroke="#FFF" stroke-width="7"/>
+  <line x1="387" y1="125" x2="387" y2="280" stroke="#FFF" stroke-width="5"/>
+  <line x1="330" y1="202" x2="445" y2="202" stroke="#FFF" stroke-width="5"/>
+  <path d="M0 36 Q250 96 500 36" fill="none" stroke="#C9A8D8" stroke-width="3"/>
+  <polygon points="48,48 76,52 60,84" fill="#F4A7C1"/>
+  <polygon points="122,60 150,64 134,96" fill="#8FD8C0"/>
+  <polygon points="200,68 228,70 212,102" fill="#F4CE74"/>
+  <polygon points="278,70 306,68 292,102" fill="#B9A7EA"/>
+  <polygon points="356,64 384,60 370,96" fill="#F4A7C1"/>
+  <polygon points="430,52 458,48 444,84" fill="#8FD8C0"/>
+  <ellipse cx="62" cy="185" rx="26" ry="32" fill="#F9B8D0"/>
+  <ellipse cx="98" cy="215" rx="22" ry="27" fill="#B9A7EA"/>
+  <rect x="0" y="530" width="500" height="170" fill="#F3E5D8"/>
+  <ellipse cx="250" cy="625" rx="200" ry="44" fill="#F9D5E5" stroke="#FFF" stroke-width="5"/>
+
+</svg>

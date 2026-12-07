@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Kağıt Bebek Dolabım — Zengin Sürükle &amp; Bırak Giydirme Oyunu</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">🌸</div>
+        <div class="brand-copy">
+          <h1>Kağıt Bebek Dolabım</h1>
+          <p>40 parça kıyafet, 6 renk seçeneği ve 5 sahne ile sürükle-bırak eğlencesi</p>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <button type="button" class="btn btn-magic" id="btn-random">
+          <span>🪄</span><span class="hide-sm">Sürpriz Kombin</span>
+        </button>
+        <button type="button" class="btn btn-clear" id="btn-clear">
+          <span>🧹</span><span class="hide-sm">Tümünü Temizle</span>
+        </button>
+        <button type="button" class="btn btn-save" id="btn-save">
+          <span>📸</span><span class="hide-sm">Hatıra Fotoğrafı İndir</span>
+        </button>
+        <button type="button" class="btn btn-sound" id="btn-sound" aria-label="Sesi Aç veya Kapat" title="Sesi Aç / Kapat">
+          🔊
+        </button>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <!-- Sol Panel: Sahne + Kağıt Bebek / Bırakma Alanı -->
+      <section class="stage-panel" aria-label="Karakter Bırakma Alanı">
+        <div class="scene-bar" id="scene-bar" aria-label="Arka Plan Seçici">
+          <button type="button" class="scene-btn active" data-scene="garden">🌸 Çiçekli Bahçe</button>
+          <button type="button" class="scene-btn" data-scene="mosque">🕌 Cami Avlusu</button>
+          <button type="button" class="scene-btn" data-scene="eidroom">🎉 Bayram Odası</button>
+          <button type="button" class="scene-btn" data-scene="night">🌙 Yıldızlı Gece</button>
+          <button type="button" class="scene-btn" data-scene="library">📚 Kitaplık</button>
+        </div>
+
+        <div class="drop-zone" id="drop-zone">
+          <div class="doll-canvas" id="doll-canvas">
+            <img src="assets/bg-garden.svg" alt="Sahne arka planı" id="layer-bg" class="doll-layer layer-bg" draggable="false" />
+            <img src="assets/character-base.svg" alt="Kız çocuk karakteri" class="doll-layer layer-base" draggable="false" />
+            <img src="assets/hair-braids.svg" alt="Örgülü saç" id="layer-hair" class="doll-layer layer-hair" draggable="false" />
+            <div id="layer-shoes" class="doll-slot" data-slot="shoes"></div>
+            <div id="layer-bottom" class="doll-slot" data-slot="bottom"></div>
+            <div id="layer-top" class="doll-slot" data-slot="top"></div>
+            <div id="layer-dress" class="doll-slot" data-slot="dress"></div>
+            <div id="layer-hijab" class="doll-slot" data-slot="hijab"></div>
+            <div id="layer-accessories" class="doll-slot" data-slot="accessory"></div>
+          </div>
+          <div class="drop-hint-ring" aria-hidden="true">Buraya Bırak ✨</div>
+        </div>
+
+        <div class="stage-tip">
+          💡 Kıyafetleri bebeğin üzerine sürükle • Çıkarmak için çift tıkla veya dışarı sürükle
+        </div>
+      </section>
+
+      <!-- Sağ Panel: 7 Sekmeli Kıyafet Dolabı -->
+      <section class="wardrobe-panel" aria-label="Kıyafet Dolabı">
+        <nav class="filter-tabs" id="filter-tabs" role="tablist">
+          <button type="button" class="tab-btn active" data-filter="all">✨ Tümü</button>
+          <button type="button" class="tab-btn" data-filter="hijab">🧕 Başörtüsü</button>
+          <button type="button" class="tab-btn" data-filter="dress">👗 Elbise &amp; Ferace</button>
+          <button type="button" class="tab-btn" data-filter="top">👚 Üst Giyim</button>
+          <button type="button" class="tab-btn" data-filter="bottom">👖 Alt Giyim</button>
+          <button type="button" class="tab-btn" data-filter="shoes">🥿 Ayakkabı</button>
+          <button type="button" class="tab-btn" data-filter="accessory">🎀 Aksesuar</button>
+        </nav>
+
+        <div class="wardrobe-grid" id="wardrobe-grid"></div>
+      </section>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="catalog.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
